@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= tituloPagina %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main class="principal">
+    <section class="seccion">
+      <h1 class="titulo-seccion">Estilo: <%= estilo %></h1>
+
+      <!-- HU3: Filtro por colores disponibles únicamente en este estilo -->
+      <div class="barra-filtro">
+        <label for="filtro-color" class="etiqueta-filtro">Filtrar por color:</label>
+        <select id="filtro-color" class="selector-color">
+          <option value="">Todos los colores</option>
+          <% colores.forEach(function(color) { %>
+            <option value="<%= color %>"><%= color %></option>
+          <% }) %>
+        </select>
+      </div>
+
+      <!-- HU2: Cuadrícula comparativa de camisetas del estilo -->
+      <div class="cuadricula" id="cuadricula-estilo">
+        <% camisetas.forEach(function(camiseta) { %>
+          <%- include('partials/tarjeta', { camiseta: camiseta }) %>
+        <% }) %>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/javascripts/app.js"></script>
+</body>
+</html>

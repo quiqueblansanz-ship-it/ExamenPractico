@@ -1,0 +1,33 @@
+<!-- views/sobre-nosotros.ejs (HU8) -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= tituloPagina %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main class="principal">
+    <section class="seccion sobre-nosotros">
+      <h1 class="titulo-seccion">Sobre <%= info.nombre %></h1>
+      <p class="texto-apoyo"><%= info.slogan %></p>
+      <p><%= info.historia %></p>
+
+      <h2 class="subtitulo-seccion">Nuestros valores</h2>
+      <ul class="lista-valores">
+        <% info.valores.forEach(function(valor) { %>
+          <li><%= valor %></li>
+        <% }) %>
+      </ul>
+
+      <p class="ubicacion"><%= info.ubicacion %></p>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/javascripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!-- views/error.ejs (HU9) -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= tituloError %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main class="principal">
+    <section class="seccion error-box">
+      <h1 class="titulo-seccion"><%= tituloError %></h1>
+      <p class="mensaje-error"><%= mensaje %></p>
+      <a href="/" class="boton-secundario">Volver al inicio</a>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/javascripts/app.js"></script>
+</body>
+</html>

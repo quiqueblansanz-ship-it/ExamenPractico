@@ -1,0 +1,38 @@
+<!-- views/login.ejs (HU10 y HU11) -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= tituloPagina %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main class="principal">
+    <section class="seccion acceso-admin">
+      <h1 class="titulo-seccion">Acceso de administrador</h1>
+
+      <% if (errorLogin) { %>
+        <p class="aviso-error" role="alert"><%= errorLogin %></p>
+      <% } %>
+
+      <form action="/login" method="POST" class="formulario-login">
+        <div class="campo">
+          <label for="usuario">Usuario</label>
+          <input type="text" id="usuario" name="usuario" required>
+        </div>
+        <div class="campo">
+          <label for="contrasena">Contraseña</label>
+          <input type="password" id="contrasena" name="contrasena" required>
+        </div>
+        <button type="submit" class="boton-principal">Entrar</button>
+      </form>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/javascripts/app.js"></script>
+</body>
+</html>

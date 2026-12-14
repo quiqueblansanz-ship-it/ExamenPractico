@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= tituloPagina %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main class="principal">
+    <article class="ficha">
+      <div class="ficha-galeria">
+        <figure class="ficha-portada">
+          <img
+            id="imagen-principal"
+            src="<%= camiseta.imagenes[0] %>"
+            alt="Vista principal de <%= camiseta.nombre %>"
+            class="imagen-principal"
+          >
+        </figure>
+
+        <!-- HU6: Miniaturas para cambiar la imagen principal sin recargar -->
+        <% if (camiseta.imagenes && camiseta.imagenes.length > 1) { %>
+          <ul class="miniaturas" aria-label="Otras vistas de la camiseta">
+            <% camiseta.imagenes.forEach(function(urlImagen, indice) { %>
+              <li class="miniatura-item">
+                <button
+                  type="button"
+                  class="boton-miniatura"
+                  data-imagen="<%= urlImagen %>"
+                  data-alt="Vista <%= indice + 1 %> de <%= camiseta.nombre %>"
+                >
+                  <img
+                    src="<%= urlImagen %>"
+                    alt="Miniatura <%= indice + 1 %> de <%= camiseta.nombre %>"
+                    class="miniatura-img"
+                  >
+                </button>
+              </li>
+            <% }) %>
+          </ul>
+        <% } %>
+      </div>
+
+      <div class="ficha-info">
+        <!-- HU4: Nombre, precio, talla, color, estilo y oferta -->
+        <h1 class="ficha-titulo"><%= camiseta.nombre %></h1>
+        <p class="ficha-precio">
+          <%= camiseta.precio.toFixed(2) %> €
+          <% if (camiseta.oferta) { %>
+            <span class="etiqueta-oferta">En oferta</span>
+          <% } %>
+        </p>
+
+        <ul class="ficha-atributos">
+          <li><strong>Estilo:</strong> <%= camiseta.estilo %></li>
+          <li><strong>Color:</strong> <%= camiseta.color %></li>
+          <li><strong>Talla:</strong> <%= camiseta.talla %></li>
+          <li><strong>Disponibilidad en oferta:</strong> <%= camiseta.oferta ? 'Sí' : 'No' %></li>
+        </ul>
+
+        <!-- HU5: Descripción con formato (párrafos, negritas y listas) -->
+        <div class="ficha-descripcion">
+          <%- camiseta.descripcion %>
+        </div>
+
+        <div class="ficha-acciones">
+          <!-- HU7: Enlace de vuelta al listado del estilo -->
+          <a href="/estilos/<%= camiseta.estilo %>" class="boton-secundario">
+            Ver más de estilo <%= camiseta.estilo %>
+          </a>
+
+          <!-- HU13: Botón de eliminar visible solo para el administrador autenticado -->
+          <% if (session && session.admin) { %>
+            <form action="/camisetas/<%= camiseta.id %>/borrar" method="POST" class="form-borrar">
+              <button type="submit" class="boton-peligro">Eliminar camiseta</button>
+            </form>
+          <% } %>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script src="/javascripts/app.js"></script>
+</body>
+</html>
