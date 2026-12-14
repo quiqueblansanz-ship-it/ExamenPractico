@@ -1,0 +1,74 @@
+[
+    {
+      "id": 1,
+      "nombre": "Camiseta Clásica Algodón",
+      "precio": 18.5,
+      "talla": "M",
+      "color": "negro",
+      "estilo": "basica",
+      "oferta": true,
+      "descripcion": "<p>Camiseta de corte recto confeccionada en <strong>algodón orgánico de 190 g/m²</strong>, suave al tacto y estable tras el lavado.</p><ul><li>Cuello redondo acanalado con cubrecosturas</li><li>Tejido transpirable para uso diario</li><li>Acabado mate sin brillos artificiales</li></ul>",
+      "imagenes": [
+        "https://picsum.photos/seed/camiseta1-a/600/750",
+        "https://picsum.photos/seed/camiseta1-b/600/750",
+        "https://picsum.photos/seed/camiseta1-c/600/750"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Camiseta Boxy Studio",
+      "precio": 24.0,
+      "talla": "L",
+      "color": "gris",
+      "estilo": "basica",
+      "oferta": false,
+      "descripcion": "<p>Silueta ligeramente amplia con <strong>hombro caído</strong> inspirada en el vestuario de estudio.</p><ul><li>Caída estructurada que no se deforma</li><li>Ideal para llevar sola o bajo sobrecamisa</li><li>Etiqueta interior suave sin picores</li></ul>",
+      "imagenes": [
+        "https://picsum.photos/seed/camiseta2-a/600/750",
+        "https://picsum.photos/seed/camiseta2-b/600/750"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Camiseta Pista 88",
+      "precio": 22.0,
+      "talla": "M",
+      "color": "rojo",
+      "estilo": "retro",
+      "oferta": true,
+      "descripcion": "<p>Inspirada en la equipación clásica de atletismo con <strong>franjas discretas</strong> y ajuste cómodo.</p><ul><li>Algodón ligero de secado ágil</li><li>Cuello y puños de punto firme</li><li>Aporta un acento cromático limpio</li></ul>",
+      "imagenes": [
+        "https://picsum.photos/seed/camiseta3-a/600/750",
+        "https://picsum.photos/seed/camiseta3-b/600/750",
+        "https://picsum.photos/seed/camiseta3-c/600/750"
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Camiseta Archivo Vinilo",
+      "precio": 26.5,
+      "talla": "S",
+      "color": "azul",
+      "estilo": "retro",
+      "oferta": false,
+      "descripcion": "<p>Prenda de inspiración noventera con <strong>estampado serigráfico</strong> de larga duración.</p><ul><li>Tinta al agua integrada en el tejido</li><li>Costuras dobles en bajo y mangas</li><li>Patronaje unisex equilibrado</li></ul>",
+      "imagenes": [
+        "https://picsum.photos/seed/camiseta4-a/600/750",
+        "https://picsum.photos/seed/camiseta4-b/600/750"
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Camiseta Ritmo Urbano",
+      "precio": 21.0,
+      "talla": "XL",
+      "color": "verde",
+      "estilo": "deportiva",
+      "oferta": true,
+      "descripcion": "<p>Pensada para moverse con libertad gracias a su <strong>punto elástico y ligero</strong>.</p><ul><li>Libertad total de movimiento en hombros</li><li>Mantiene la forma durante toda la jornada</li><li>Fácil de combinar con prendas neutras</li></ul>",
+      "imagenes": [
+        "https://picsum.photos/seed/camiseta5-a/600/750",
+        "https://picsum.photos/seed/camiseta5-b/600/750"
+      ]
+    }
+  ]

@@ -1,0 +1,23 @@
+<!-- Menú principal de navegación, estilos y sesión de administrador -->
+<nav class="menu" aria-label="Navegación principal">
+    <ul class="menu-lista">
+      <li class="menu-item"><a href="/" class="menu-enlace">Inicio</a></li>
+      <% estilosMenu.forEach(function(estilo) { %>
+        <li class="menu-item">
+          <a href="/estilos/<%= estilo %>" class="menu-enlace"><%= estilo %></a>
+        </li>
+      <% }) %>
+      <li class="menu-item">
+        <a href="/sobre-nosotros" class="menu-enlace">Sobre nosotros</a>
+      </li>
+      <% if (session && session.admin) { %>
+        <li class="menu-item">
+          <a href="/logout" class="menu-enlace">Cerrar sesión</a>
+        </li>
+      <% } else { %>
+        <li class="menu-item">
+          <a href="/login" class="menu-enlace">Admin</a>
+        </li>
+      <% } %>
+    </ul>
+  </nav>

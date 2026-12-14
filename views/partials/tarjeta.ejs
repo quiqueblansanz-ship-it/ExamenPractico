@@ -1,0 +1,26 @@
+<!-- Tarjeta reutilizable de camiseta (único punto con fotografía en color) -->
+<article class="tarjeta" data-color="<%= camiseta.color %>">
+    <a href="/camisetas/<%= camiseta.id %>" class="tarjeta-enlace">
+      <figure class="tarjeta-figura">
+        <img
+          src="<%= camiseta.imagenes[0] %>"
+          alt="Fotografía de <%= camiseta.nombre %>"
+          class="tarjeta-imagen"
+        >
+      </figure>
+      <div class="tarjeta-cuerpo">
+        <h3 class="tarjeta-titulo"><%= camiseta.nombre %></h3>
+        <p class="tarjeta-meta">
+          <span>Estilo: <%= camiseta.estilo %></span>
+          <span>Color: <%= camiseta.color %></span>
+          <span>Talla: <%= camiseta.talla %></span>
+        </p>
+        <p class="tarjeta-precio">
+          <%= camiseta.precio.toFixed(2) %> €
+          <% if (camiseta.oferta) { %>
+            <span class="etiqueta-oferta">En oferta</span>
+          <% } %>
+        </p>
+      </div>
+    </a>
+  </article>
