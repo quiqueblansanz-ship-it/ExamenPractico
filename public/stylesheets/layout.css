@@ -1,0 +1,74 @@
+/* Cabecera, navegación y pie en escala de grises con Flexbox */
+.cabecera {
+    background-color: var(--fondo-superficie);
+    border-bottom: 1px solid var(--borde-suave);
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  
+    .marca-enlace {
+      text-decoration: none;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--texto-principal);
+    }
+  
+    .marca-eslogan {
+      margin: 0.2rem 0 0;
+      font-size: 0.9rem;
+      color: var(--texto-secundario);
+    }
+  }
+  
+  .menu-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  
+    .menu-enlace {
+      display: inline-block;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--borde-suave);
+      text-decoration: none;
+      color: var(--texto-principal);
+      background-color: var(--fondo-principal);
+  
+      &:hover {
+        background-color: var(--fondo-boton);
+        color: var(--texto-claro);
+        border-color: var(--borde-fuerte);
+      }
+    }
+  }
+  
+  .pie {
+    background-color: var(--fondo-superficie);
+    border-top: 1px solid var(--borde-suave);
+    color: var(--texto-secundario);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
+  @media (max-width: 699px) {
+    .cabecera {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .menu-lista {
+      width: 100%;
+      flex-direction: column;
+    }
+  
+    .menu-enlace {
+      width: 100%;
+      text-align: center;
+    }
+  }

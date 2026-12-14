@@ -1,0 +1,232 @@
+/* Cuadrícula de camisetas, ficha y controles; las fotos de camisetas conservan su color */
+.titulo-seccion {
+    margin: 0 0 0.5rem;
+    font-size: 1.6rem;
+  }
+  
+  .texto-apoyo,
+  .mensaje-vacio,
+  .ubicacion {
+    color: var(--texto-secundario);
+  }
+  
+  .barra-filtro {
+    margin: 1rem 0 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  
+    .selector-color {
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--borde-fuerte);
+      background-color: var(--fondo-superficie);
+      color: var(--texto-principal);
+    }
+  }
+  
+  .cuadricula {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+  
+  .tarjeta {
+    background-color: var(--fondo-superficie);
+    border: 1px solid var(--borde-suave);
+  
+    .tarjeta-enlace {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      text-decoration: none;
+    }
+  
+    .tarjeta-figura {
+      margin: 0;
+      background-color: var(--fondo-principal);
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+    }
+  
+    .tarjeta-imagen {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  
+    .tarjeta-cuerpo {
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+  
+    .tarjeta-titulo {
+      margin: 0;
+      font-size: 1.05rem;
+    }
+  
+    .tarjeta-meta {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--texto-secundario);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+  
+    .tarjeta-precio {
+      margin: 0.25rem 0 0;
+      font-weight: 700;
+    }
+  }
+  
+  .etiqueta-oferta {
+    margin-left: 0.4rem;
+    padding: 0.15rem 0.45rem;
+    border: 1px solid var(--borde-fuerte);
+    background-color: var(--fondo-principal);
+    color: var(--texto-principal);
+    font-size: 0.78rem;
+    font-weight: 600;
+  }
+  
+  .ficha {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2rem;
+    background-color: var(--fondo-superficie);
+    border: 1px solid var(--borde-suave);
+    padding: 1.5rem;
+  
+    .ficha-portada {
+      margin: 0;
+      background-color: var(--fondo-principal);
+      border: 1px solid var(--borde-suave);
+    }
+  
+    .imagen-principal {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+  }
+  
+  .miniaturas {
+    list-style: none;
+    margin: 0.75rem 0 0;
+    padding: 0;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  
+    .boton-miniatura {
+      padding: 0.15rem;
+      border: 1px solid var(--borde-suave);
+      background-color: var(--fondo-superficie);
+      cursor: pointer;
+  
+      &:hover {
+        border-color: var(--texto-principal);
+      }
+    }
+  
+    .miniatura-img {
+      width: 64px;
+      height: 80px;
+      object-fit: cover;
+    }
+  }
+  
+  .ficha-atributos {
+    list-style: none;
+    margin: 1rem 0;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--borde-suave);
+    background-color: var(--fondo-principal);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  
+  .ficha-descripcion {
+    margin: 1rem 0 1.5rem;
+    color: var(--texto-principal);
+  }
+  
+  .ficha-acciones,
+  .formulario-login {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+  }
+  
+  .formulario-login {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 360px;
+  
+    .campo {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+  
+    input {
+      padding: 0.5rem 0.65rem;
+      border: 1px solid var(--borde-fuerte);
+      background-color: var(--fondo-superficie);
+      color: var(--texto-principal);
+    }
+  }
+  
+  .boton-principal,
+  .boton-secundario,
+  .boton-peligro {
+    display: inline-block;
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--borde-fuerte);
+    text-decoration: none;
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  
+  .boton-principal,
+  .boton-peligro {
+    background-color: var(--fondo-boton);
+    color: var(--texto-claro);
+  
+    &:hover {
+      background-color: var(--fondo-boton-hover);
+    }
+  }
+  
+  .boton-secundario {
+    background-color: var(--fondo-principal);
+    color: var(--texto-principal);
+  
+    &:hover {
+      background-color: var(--borde-suave);
+    }
+  }
+  
+  .aviso-error,
+  .mensaje-error {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--borde-fuerte);
+    background-color: var(--fondo-principal);
+    color: var(--texto-principal);
+  }
+  
+  @media (max-width: 699px) {
+    .cuadricula,
+    .ficha {
+      grid-template-columns: 1fr;
+    }
+  
+    .ficha {
+      padding: 1rem;
+    }
+  }

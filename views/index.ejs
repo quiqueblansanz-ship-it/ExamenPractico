@@ -14,12 +14,11 @@
       <h1 class="titulo-seccion">Camisetas en oferta</h1>
       <p class="texto-apoyo">Selección de prendas rebajadas disponibles ahora mismo.</p>
 
-      <% var listaCamisetas = Array.isArray(camisetas) ? camisetas : []; %>
-      <% if (listaCamisetas.length === 0) { %>
+      <% if (camisetas.length === 0) { %>
         <p class="mensaje-vacio">No hay camisetas en oferta en este momento.</p>
       <% } else { %>
         <div class="cuadricula">
-          <% listaCamisetas.forEach(function(camiseta) { %>
+          <% camisetas.forEach(function(camiseta) { %>
             <%- include('partials/tarjeta', { camiseta: camiseta }) %>
           <% }) %>
         </div>

@@ -1,0 +1,15 @@
+/* Paleta estricta en escala de grises: fondos, textos, bordes y botones neutros */
+:root {
+    --fondo-principal: #f4f4f4;
+    --fondo-superficie: #ffffff;
+    --fondo-oscuro: #181818;
+    --fondo-boton: #262626;
+    --fondo-boton-hover: #404040;
+    --texto-principal: #181818;
+    --texto-secundario: #555555;
+    --texto-claro: #f4f4f4;
+    --borde-suave: #cccccc;
+    --borde-fuerte: #333333;
+    --ancho-maximo: 1120px;
+    --fuente-base: system-ui, -apple-system, sans-serif;
+  }

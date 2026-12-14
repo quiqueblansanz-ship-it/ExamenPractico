@@ -1,0 +1,5 @@
+/* Punto único de entrada CSS */
+@import url(vars.css);
+@import url(base.css);
+@import url(layout.css);
+@import url(catalogo.css);
